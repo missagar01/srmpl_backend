@@ -1,0 +1,40 @@
+[2026-09-25T12:19:37.358+05:30] [INFO] ◇ injected env (0) from .env [2m// tip: ⌘ custom filepath { path: '/custom/path/.env' }[0m
+[2026-09-25T12:19:41.432+05:30] [INFO] Server running at http://localhost:5000
+[2026-09-25T12:19:41.453+05:30] [INFO] [indentSync] Scheduled to run every minute.
+[2026-09-25T12:19:38.750+05:30] [INFO] Oracle Client initialized for 11g compatibility
+[2026-09-25T12:20:00.020+05:30] [INFO] [SSH Tunnel] Establishing tunnel...
+[2026-09-25T12:20:00.304+05:30] [INFO] [SSH Tunnel] SSH connection successfully established
+[2026-09-25T12:20:00.305+05:30] [INFO] [SSH Tunnel] Local server forwarding 127.0.0.1:1521 -> 127.0.0.1:1521 via SSH
+[2026-09-25T12:20:00.350+05:30] [INFO] [DB] Pool "job" ready (min 0, max 1).
+[2026-09-25T12:21:01.820+05:30] [INFO] [DB] Pool "http" ready (min 2, max 10).
+[2026-09-25T12:21:01.884+05:30] [INFO] [orderService] User code not found in USER_MAST for purchaser: AJAY
+[2026-09-25T12:21:01.886+05:30] [INFO] [getIndentDetails] Searching => vrno: QB26Y-00149, item: S01010014
+[2026-09-25T12:21:01.939+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-25T12:21:01.963+05:30] [INFO] Generated new VRNO: MC26Y-00562 for entity PA
+[2026-09-25T12:21:01.997+05:30] [INFO] Looking up ADDRESS_MAST details for GST: 22AACFL3345F1ZT
+[2026-09-25T12:21:02.029+05:30] [INFO] Looking up contact details for ACC_CODE: ELA01
+[2026-09-25T12:21:02.028+05:30] [INFO] Found Acc Code: ELA01 for GST: 22AACFL3345F1ZT
+[2026-09-25T12:21:02.089+05:30] [INFO] [getIndentDetails] Searching => vrno: QB26Y-00149, item: S01010014
+[2026-09-25T12:21:02.118+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-25T12:21:02.120+05:30] [INFO] [createOrder] Found indent for QB26Y-00149/S01010014: {"ENTITY_CODE":"PA","DIV_CODE":"F1","DEPT_CODE":"MECH","COST_CODE":"PANKJ","SLNO":5,"UM":"MTR","MAKE_CODE":null,"USER_CODE":"PA013","REMARK":"lab use"}
+[2026-09-25T12:21:02.121+05:30] [INFO] [createOrder] DIV_CODE set from DB: F1 for QB26Y-00149
+[2026-09-25T12:21:02.124+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[0]: ENTITY=PA, DIV_CODE=F1, DEPT=MECH, COST=PANKJ, ITEM=S01010014, GST_CODE=undefined
+[2026-09-25T12:21:02.149+05:30] [INFO] [getIndentDetails] Searching => vrno: QB26Y-00149, item: S01160015
+[2026-09-25T12:21:02.181+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-25T12:21:02.182+05:30] [INFO] [createOrder] Found indent for QB26Y-00149/S01160015: {"ENTITY_CODE":"PA","DIV_CODE":"F1","DEPT_CODE":"MECH","COST_CODE":"PANKJ","SLNO":1,"UM":"NOS","MAKE_CODE":null,"USER_CODE":"PA013","REMARK":"f/c lab"}
+[2026-09-25T12:21:02.183+05:30] [INFO] [createOrder] DIV_CODE set from DB: F1 for QB26Y-00149
+[2026-09-25T12:21:02.183+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[1]: ENTITY=PA, DIV_CODE=F1, DEPT=MECH, COST=PANKJ, ITEM=S01160015, GST_CODE=7017
+[2026-09-25T12:21:02.211+05:30] [INFO] [getIndentDetails] Searching => vrno: QB26Y-00149, item: S01160028
+[2026-09-25T12:21:02.227+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-25T12:21:02.232+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[2]: ENTITY=PA, DIV_CODE=F1, DEPT=MECH, COST=PANKJ, ITEM=S01160028, GST_CODE=7017
+[2026-09-25T12:21:02.229+05:30] [INFO] [createOrder] DIV_CODE set from DB: F1 for QB26Y-00149
+[2026-09-25T12:21:02.228+05:30] [INFO] [createOrder] Found indent for QB26Y-00149/S01160028: {"ENTITY_CODE":"PA","DIV_CODE":"F1","DEPT_CODE":"MECH","COST_CODE":"PANKJ","SLNO":3,"UM":"NOS","MAKE_CODE":null,"USER_CODE":"PA013","REMARK":"f/c lab use"}
+[2026-09-25T12:21:02.257+05:30] [INFO] [getIndentDetails] Searching => vrno: QB26Y-00149, item: S01160016
+[2026-09-25T12:21:02.273+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-25T12:21:02.274+05:30] [INFO] [createOrder] Found indent for QB26Y-00149/S01160016: {"ENTITY_CODE":"PA","DIV_CODE":"F1","DEPT_CODE":"MECH","COST_CODE":"PANKJ","SLNO":2,"UM":"NOS","MAKE_CODE":null,"USER_CODE":"PA013","REMARK":"f/c  lab use"}
+[2026-09-25T12:21:02.274+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[3]: ENTITY=PA, DIV_CODE=F1, DEPT=MECH, COST=PANKJ, ITEM=S01160016, GST_CODE=undefined
+[2026-09-25T12:21:02.274+05:30] [INFO] [createOrder] DIV_CODE set from DB: F1 for QB26Y-00149
+[2026-09-25T12:21:28.647+05:30] [INFO] ◇ injected env (0) from .env [2m// tip: ◈ encrypted .env [www.dotenvx.com][0m
+[2026-09-25T12:21:28.846+05:30] [INFO] Server running at http://localhost:5000
+[2026-09-25T12:21:28.864+05:30] [INFO] [indentSync] Scheduled to run every minute.
+[2026-09-25T12:21:28.735+05:30] [INFO] Oracle Client initialized for 11g compatibility

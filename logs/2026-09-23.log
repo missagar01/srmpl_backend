@@ -1,0 +1,62 @@
+[2026-09-23T14:39:14.549+05:30] [INFO] ◇ injected env (0) from .env [2m// tip: ⌁ auth for agents [www.vestauth.com][0m
+[2026-09-23T14:39:15.792+05:30] [INFO] Oracle Client initialized for 11g compatibility
+[2026-09-23T14:39:18.382+05:30] [INFO] Server running at http://localhost:5000
+[2026-09-23T14:39:18.406+05:30] [INFO] [indentSync] Scheduled to run every minute.
+[2026-09-23T14:39:44.324+05:30] [INFO] [SSH Tunnel] Establishing tunnel...
+[2026-09-23T14:39:44.569+05:30] [INFO] [SSH Tunnel] SSH connection successfully established
+[2026-09-23T14:39:44.573+05:30] [INFO] [SSH Tunnel] Local server forwarding 127.0.0.1:1521 -> 127.0.0.1:1521 via SSH
+[2026-09-23T14:39:45.185+05:30] [INFO] [DB] Pool "http" ready (min 2, max 10).
+[2026-09-23T14:39:45.249+05:30] [INFO] [orderService] User code not found in USER_MAST for purchaser: AJAY
+[2026-09-23T14:39:45.252+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00599, item: S01111921
+[2026-09-23T14:39:45.273+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-23T14:39:45.288+05:30] [INFO] Generated new VRNO: MJ26Y-01096 for entity AL
+[2026-09-23T14:39:45.306+05:30] [INFO] Looking up ADDRESS_MAST details for GST: 22AYUPS3846A1ZA
+[2026-09-23T14:40:00.018+05:30] [INFO] [DB] Pool "job" ready (min 0, max 1).
+[2026-09-23T14:41:00.318+05:30] [WARN] [DB] Tearing down pool "http" (SIGINT).
+[2026-09-23T16:52:33.951+05:30] [INFO] ◇ injected env (0) from .env [2m// tip: ⌘ enable debugging { debug: true }[0m
+[2026-09-23T16:52:34.033+05:30] [INFO] Oracle Client initialized for 11g compatibility
+[2026-09-23T16:52:34.143+05:30] [INFO] Server running at http://localhost:5000
+[2026-09-23T16:52:34.161+05:30] [INFO] [indentSync] Scheduled to run every minute.
+[2026-09-23T16:53:00.019+05:30] [INFO] [SSH Tunnel] Establishing tunnel...
+[2026-09-23T16:53:00.288+05:30] [INFO] [SSH Tunnel] SSH connection successfully established
+[2026-09-23T16:53:00.291+05:30] [INFO] [SSH Tunnel] Local server forwarding 127.0.0.1:1521 -> 127.0.0.1:1521 via SSH
+[2026-09-23T16:53:00.314+05:30] [INFO] [DB] Pool "job" ready (min 0, max 1).
+[2026-09-23T16:57:34.150+05:30] [INFO] [heartbeat] Backend alive. Uptime: 5m. Last indent sync: 2026-09-23T11:27:00.012Z (ok).
+[2026-09-23T16:59:06.816+05:30] [WARN] [DB] Tearing down pool "job" (SIGINT).
+[2026-09-23T17:34:33.621+05:30] [INFO] ◇ injected env (0) from .env [2m// tip: ⌘ suppress logs { quiet: true }[0m
+[2026-09-23T17:34:33.809+05:30] [INFO] Server running at http://localhost:5000
+[2026-09-23T17:34:33.828+05:30] [INFO] [indentSync] Scheduled to run every minute.
+[2026-09-23T17:34:33.700+05:30] [INFO] Oracle Client initialized for 11g compatibility
+[2026-09-23T17:34:53.525+05:30] [INFO] [SSH Tunnel] Establishing tunnel...
+[2026-09-23T17:34:53.786+05:30] [INFO] [SSH Tunnel] SSH connection successfully established
+[2026-09-23T17:34:53.789+05:30] [INFO] [SSH Tunnel] Local server forwarding 127.0.0.1:1521 -> 127.0.0.1:1521 via SSH
+[2026-09-23T17:34:54.418+05:30] [INFO] [DB] Pool "http" ready (min 2, max 10).
+[2026-09-23T17:34:54.482+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00599, item: S01111921
+[2026-09-23T17:34:54.480+05:30] [INFO] [orderService] User code not found in USER_MAST for purchaser: AJAY
+[2026-09-23T17:34:54.507+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-23T17:34:54.539+05:30] [INFO] Generated new VRNO: MJ26Y-01097 for entity AL
+[2026-09-23T17:34:54.572+05:30] [INFO] Looking up ADDRESS_MAST details for GST: 22AYUPS3846A1ZA
+[2026-09-23T17:35:00.036+05:30] [INFO] [DB] Pool "job" ready (min 0, max 1).
+[2026-09-23T17:35:54.810+05:30] [WARN] [DB] Tearing down pool "http" (SIGINT).
+[2026-09-23T18:39:49.510+05:30] [INFO] ◇ injected env (0) from .env [2m// tip: ◈ encrypted .env [www.dotenvx.com][0m
+[2026-09-23T18:39:49.701+05:30] [INFO] Server running at http://localhost:5000
+[2026-09-23T18:39:49.719+05:30] [INFO] [indentSync] Scheduled to run every minute.
+[2026-09-23T18:39:49.588+05:30] [INFO] Oracle Client initialized for 11g compatibility
+[2026-09-23T18:40:00.019+05:30] [INFO] [SSH Tunnel] Establishing tunnel...
+[2026-09-23T18:40:00.284+05:30] [INFO] [SSH Tunnel] SSH connection successfully established
+[2026-09-23T18:40:00.285+05:30] [INFO] [SSH Tunnel] Local server forwarding 127.0.0.1:1521 -> 127.0.0.1:1521 via SSH
+[2026-09-23T18:40:00.313+05:30] [INFO] [DB] Pool "job" ready (min 0, max 1).
+[2026-09-23T18:40:04.707+05:30] [INFO] [DB] Pool "http" ready (min 2, max 10).
+[2026-09-23T18:40:04.769+05:30] [INFO] [orderService] User code not found in USER_MAST for purchaser: AJAY
+[2026-09-23T18:40:04.769+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00599, item: S01111921
+[2026-09-23T18:40:04.786+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-23T18:40:04.801+05:30] [INFO] Generated new VRNO: MJ26Y-01097 for entity AL
+[2026-09-23T18:40:04.817+05:30] [INFO] Looking up ADDRESS_MAST details for GST: 22AYUPS3846A1ZA
+[2026-09-23T18:40:04.836+05:30] [INFO] Found Acc Code: EDE17 for GST: 22AYUPS3846A1ZA
+[2026-09-23T18:40:04.837+05:30] [INFO] Looking up contact details for ACC_CODE: EDE17
+[2026-09-23T18:40:04.878+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00599, item: S01111921
+[2026-09-23T18:40:04.894+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-23T18:40:04.898+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[0]: ENTITY=AL, DIV_CODE=F2, DEPT=ELT, COST=CC026, ITEM=S01111921, GST_CODE=84143000
+[2026-09-23T18:40:04.895+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00599
+[2026-09-23T18:40:04.895+05:30] [INFO] [createOrder] Found indent for QL26Y-00599/S01111921: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"ELT","COST_CODE":"CC026","SLNO":3,"UM":"NOS","MAKE_CODE":"NA","USER_CODE":"AL008","REMARK":"COPPER WINDING"}
+[2026-09-23T18:40:09.990+05:30] [WARN] [DB] Tearing down pool "http" (SIGINT).

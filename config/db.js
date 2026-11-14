@@ -3,13 +3,21 @@ const oracledb = require('oracledb');
 const net = require('net');
 const { Client } = require('ssh2');
 
-// Initialize Oracle Client for 11g (Thick Mode)
+// The 11g database requires Thick mode. Initialize it before creating any pools.
+// ORACLE_CLIENT_PATH overrides the platform-specific Windows setting or the Linux deployment path.
+const oracleClientDir = process.env.ORACLE_CLIENT_PATH ||
+  (process.platform === 'win32' ? process.env.ORACLE_CLIENT_PATH_WIN32 : process.env.ORACLE_CLIENT_LIB_DIR);
 try {
-  const clientOpts = process.env.ORACLE_CLIENT_PATH ? { libDir: process.env.ORACLE_CLIENT_PATH } : {};
-  oracledb.initOracleClient(clientOpts);
+  oracledb.initOracleClient(oracleClientDir ? { libDir: oracleClientDir } : {});
   console.log('Oracle Client initialized for 11g compatibility');
 } catch (err) {
-  console.error('Failed to initialize Oracle Client:', err);
+  throw new Error(
+    `Oracle Client initialization failed; this database requires node-oracledb Thick mode. ` +
+    `Set ORACLE_CLIENT_PATH (or ORACLE_CLIENT_PATH_WIN32 on Windows / ORACLE_CLIENT_LIB_DIR elsewhere) ` +
+    `to a client library directory matching ` +
+    `the ${process.arch} Node.js process and ${process.platform} host. ${err.message}`,
+    { cause: err }
+  );
 }
 
 // If Oracle stops responding mid-call, fail after 30s instead of hanging
@@ -29,8 +37,8 @@ function cleanupTunnel() {
       try { activeTunnel.sshClient.end(); } catch (e) {}
     }
     activeTunnel = null;
-    tunnelPromise = null;
   }
+  tunnelPromise = null;
   // The tunnel is what every pooled connection rides on. Once it's gone, every
   // connection in both pools is dead - tear the pools down so the next
   // getConnection()/getJobConnection() rebuilds them over a fresh tunnel
@@ -138,8 +146,13 @@ function createSshTunnel() {
       port: sshPort,
       username: sshUser,
       password: sshPassword,
-      readyTimeout: 20000
+      readyTimeout: 30000,
+      keepaliveInterval: 10000,
+      keepaliveCountMax: 3
     });
+  }).catch((err) => {
+    cleanupTunnel();
+    throw err;
   });
 
   return tunnelPromise;

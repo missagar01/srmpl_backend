@@ -1,0 +1,107 @@
+[2026-09-18T11:49:27.052+05:30] [INFO] ◇ injected env (0) from .env [2m// tip: ⌘ override existing { override: true }[0m
+[2026-09-18T11:49:28.311+05:30] [INFO] Oracle Client initialized for 11g compatibility
+[2026-09-18T11:49:30.633+05:30] [INFO] [indentSync] Scheduled to run every minute.
+[2026-09-18T11:49:30.583+05:30] [INFO] Server running at http://localhost:5000
+[2026-09-18T11:50:00.048+05:30] [INFO] [SSH Tunnel] Establishing tunnel...
+[2026-09-18T11:50:00.287+05:30] [INFO] [SSH Tunnel] SSH connection successfully established
+[2026-09-18T11:50:00.292+05:30] [INFO] [SSH Tunnel] Local server forwarding 127.0.0.1:1521 -> 127.0.0.1:1521 via SSH
+[2026-09-18T11:50:00.386+05:30] [INFO] [DB] Pool "job" ready (min 0, max 1).
+[2026-09-18T11:52:31.188+05:30] [INFO] [DB] Pool "http" ready (min 2, max 10).
+[2026-09-18T11:52:31.251+05:30] [INFO] [orderService] Resolved user code: SR00189 for purchaser: HARPREET SINGH
+[2026-09-18T11:52:31.253+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00585, item: S01230440
+[2026-09-18T11:52:31.299+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-18T11:52:31.370+05:30] [INFO] Generated new VRNO: MJ26Y-01061 for entity AL
+[2026-09-18T11:52:31.395+05:30] [INFO] Looking up ADDRESS_MAST details for GST: 22AHRPB8641A1ZQ
+[2026-09-18T11:52:31.425+05:30] [INFO] Found Acc Code: EBA01 for GST: 22AHRPB8641A1ZQ
+[2026-09-18T11:52:31.426+05:30] [INFO] Looking up contact details for ACC_CODE: EBA01
+[2026-09-18T11:52:31.452+05:30] [INFO] Resolved contact details for ACC_CODE EBA01: {"CONTACT_PERSON":"GANESH BANSAL JI","MOBILE":"98261 20271","EMAIL":"bansalindustrial@gmail.com"}
+[2026-09-18T11:52:31.483+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00585, item: S01230440
+[2026-09-18T11:52:31.513+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-18T11:52:31.514+05:30] [INFO] [createOrder] Found indent for QL26Y-00585/S01230440: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"MECH","COST_CODE":"CC017","SLNO":10,"UM":"NOS","MAKE_CODE":"GATE","USER_CODE":"AL0055","REMARK":"PSI 4715"}
+[2026-09-18T11:52:31.515+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00585
+[2026-09-18T11:52:31.518+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[0]: ENTITY=AL, DIV_CODE=F2, DEPT=MECH, COST=CC017, ITEM=S01230440, GST_CODE=4009
+[2026-09-18T11:52:31.545+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00585, item: S01230450
+[2026-09-18T11:52:31.576+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-18T11:52:31.577+05:30] [INFO] [createOrder] Found indent for QL26Y-00585/S01230450: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"MECH","COST_CODE":"CC017","SLNO":9,"UM":"NOS","MAKE_CODE":"GATE","USER_CODE":"AL0055","REMARK":"PSI-  4715 , ST-ST"}
+[2026-09-18T11:52:31.578+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00585
+[2026-09-18T11:52:31.580+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[1]: ENTITY=AL, DIV_CODE=F2, DEPT=MECH, COST=CC017, ITEM=S01230450, GST_CODE=4009
+[2026-09-18T11:52:31.608+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00585, item: S01350062
+[2026-09-18T11:52:31.622+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-18T11:52:31.622+05:30] [INFO] [createOrder] Found indent for QL26Y-00585/S01350062: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"MECH","COST_CODE":"CC017","SLNO":23,"UM":"MTR","MAKE_CODE":"NA","USER_CODE":"AL0055","REMARK":"."}
+[2026-09-18T11:52:31.625+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[2]: ENTITY=AL, DIV_CODE=F2, DEPT=MECH, COST=CC017, ITEM=S01350062, GST_CODE=7318
+[2026-09-18T11:52:31.623+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00585
+[2026-09-18T11:52:51.243+05:30] [INFO] [orderService] Resolved user code: SR00189 for purchaser: HARPREET SINGH
+[2026-09-18T11:52:51.244+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00585, item: S01191789
+[2026-09-18T11:52:51.259+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-18T11:52:51.275+05:30] [INFO] Generated new VRNO: MJ26Y-01062 for entity AL
+[2026-09-18T11:52:51.289+05:30] [INFO] Looking up ADDRESS_MAST details for GST: 22ADGPJ5018E1Z4
+[2026-09-18T11:52:51.311+05:30] [INFO] Looking up contact details for ACC_CODE: ESI04
+[2026-09-18T11:52:51.311+05:30] [INFO] Found Acc Code: ESI04 for GST: 22ADGPJ5018E1Z4
+[2026-09-18T11:52:51.352+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00585, item: S01191789
+[2026-09-18T11:52:51.368+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-18T11:52:51.368+05:30] [INFO] [createOrder] Found indent for QL26Y-00585/S01191789: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"MECH","COST_CODE":"CC017","SLNO":15,"UM":"NOS","MAKE_CODE":"GATE","USER_CODE":"AL0055","REMARK":"."}
+[2026-09-18T11:52:51.369+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00585
+[2026-09-18T11:52:51.369+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[0]: ENTITY=AL, DIV_CODE=F2, DEPT=MECH, COST=CC017, ITEM=S01191789, GST_CODE=73043121
+[2026-09-18T11:52:51.384+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00585, item: S01130120
+[2026-09-18T11:52:51.400+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-18T11:52:51.401+05:30] [INFO] [createOrder] Found indent for QL26Y-00585/S01130120: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"MECH","COST_CODE":"CC017","SLNO":14,"UM":"NOS","MAKE_CODE":"GATE","USER_CODE":"AL0055","REMARK":"ST-ST"}
+[2026-09-18T11:52:51.401+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[1]: ENTITY=AL, DIV_CODE=F2, DEPT=MECH, COST=CC017, ITEM=S01130120, GST_CODE=4009
+[2026-09-18T11:52:51.401+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00585
+[2026-09-18T11:52:51.415+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00585, item: S01230883
+[2026-09-18T11:52:51.432+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-18T11:52:51.432+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00585
+[2026-09-18T11:52:51.432+05:30] [INFO] [createOrder] Found indent for QL26Y-00585/S01230883: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"MECH","COST_CODE":"CC017","SLNO":13,"UM":"NOS","MAKE_CODE":"GATE","USER_CODE":"AL0055","REMARK":"R2 PSI 4000, ST-ST"}
+[2026-09-18T11:52:51.433+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[2]: ENTITY=AL, DIV_CODE=F2, DEPT=MECH, COST=CC017, ITEM=S01230883, GST_CODE=7307
+[2026-09-18T11:52:51.447+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00585, item: S01230826
+[2026-09-18T11:52:51.463+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-18T11:52:51.463+05:30] [INFO] [createOrder] Found indent for QL26Y-00585/S01230826: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"MECH","COST_CODE":"CC017","SLNO":12,"UM":"NOS","MAKE_CODE":"GATE","USER_CODE":"AL0055","REMARK":".ST-90\nST-90"}
+[2026-09-18T11:52:51.464+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00585
+[2026-09-18T11:52:51.465+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[3]: ENTITY=AL, DIV_CODE=F2, DEPT=MECH, COST=CC017, ITEM=S01230826, GST_CODE=38123020
+[2026-09-18T11:52:51.492+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00585, item: S01230208
+[2026-09-18T11:52:51.508+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-18T11:52:51.508+05:30] [INFO] [createOrder] Found indent for QL26Y-00585/S01230208: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"MECH","COST_CODE":"CC017","SLNO":11,"UM":"NOS","MAKE_CODE":"GATE","USER_CODE":"AL0055","REMARK":"."}
+[2026-09-18T11:52:51.508+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00585
+[2026-09-18T11:52:51.509+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[4]: ENTITY=AL, DIV_CODE=F2, DEPT=MECH, COST=CC017, ITEM=S01230208, GST_CODE=73052010
+[2026-09-18T11:53:08.521+05:30] [INFO] [orderService] Resolved user code: SR00189 for purchaser: HARPREET SINGH
+[2026-09-18T11:53:08.522+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00585, item: S01230196
+[2026-09-18T11:53:08.538+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-18T11:53:08.553+05:30] [INFO] Generated new VRNO: MJ26Y-01063 for entity AL
+[2026-09-18T11:53:08.568+05:30] [INFO] Looking up ADDRESS_MAST details for GST: 22AGQPD9965M1ZP
+[2026-09-18T11:53:08.589+05:30] [INFO] Found Acc Code: ECA01 for GST: 22AGQPD9965M1ZP
+[2026-09-18T11:53:08.589+05:30] [INFO] Looking up contact details for ACC_CODE: ECA01
+[2026-09-18T11:53:08.634+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00585, item: S01230196
+[2026-09-18T11:53:08.663+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-18T11:53:08.664+05:30] [INFO] [createOrder] Found indent for QL26Y-00585/S01230196: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"MECH","COST_CODE":"CC017","SLNO":8,"UM":"NOS","MAKE_CODE":"NA","USER_CODE":"AL0055","REMARK":"."}
+[2026-09-18T11:53:08.665+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00585
+[2026-09-18T11:53:08.666+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[0]: ENTITY=AL, DIV_CODE=F2, DEPT=MECH, COST=CC017, ITEM=S01230196, GST_CODE=7307
+[2026-09-18T11:53:08.694+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00585, item: S01230203
+[2026-09-18T11:53:08.709+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-18T11:53:08.710+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00585
+[2026-09-18T11:53:08.710+05:30] [INFO] [createOrder] Found indent for QL26Y-00585/S01230203: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"MECH","COST_CODE":"CC017","SLNO":7,"UM":"NOS","MAKE_CODE":"NA","USER_CODE":"AL0055","REMARK":"."}
+[2026-09-18T11:53:08.711+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[1]: ENTITY=AL, DIV_CODE=F2, DEPT=MECH, COST=CC017, ITEM=S01230203, GST_CODE=undefined
+[2026-09-18T11:53:08.734+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00585, item: S01230199
+[2026-09-18T11:53:08.756+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-18T11:53:08.757+05:30] [INFO] [createOrder] Found indent for QL26Y-00585/S01230199: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"MECH","COST_CODE":"CC017","SLNO":6,"UM":"NOS","MAKE_CODE":"NA","USER_CODE":"AL0055","REMARK":"."}
+[2026-09-18T11:53:08.757+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[2]: ENTITY=AL, DIV_CODE=F2, DEPT=MECH, COST=CC017, ITEM=S01230199, GST_CODE=undefined
+[2026-09-18T11:53:08.757+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00585
+[2026-09-18T11:53:08.772+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00585, item: S01230205
+[2026-09-18T11:53:08.788+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-18T11:53:08.788+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00585
+[2026-09-18T11:53:08.788+05:30] [INFO] [createOrder] Found indent for QL26Y-00585/S01230205: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"MECH","COST_CODE":"CC017","SLNO":5,"UM":"NOS","MAKE_CODE":"NA","USER_CODE":"AL0055","REMARK":"."}
+[2026-09-18T11:53:08.789+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[3]: ENTITY=AL, DIV_CODE=F2, DEPT=MECH, COST=CC017, ITEM=S01230205, GST_CODE=01019010
+[2026-09-18T11:54:30.583+05:30] [INFO] [heartbeat] Backend alive. Uptime: 5m. Last indent sync: 2026-09-18T06:24:00.028Z (ok).
+[2026-09-18T11:58:00.274+05:30] [INFO] [indentSync] Found 1 approved indent item(s) to sync.
+[2026-09-18T11:58:01.091+05:30] [INFO] [indentSync] Sent 1 item(s) for entity PA: QB26Y-00182/S01110551 (approved 2026-09-18T06:27:18.000Z)
+[2026-09-18T11:59:30.585+05:30] [INFO] [heartbeat] Backend alive. Uptime: 10m. Last indent sync: 2026-09-18T06:29:00.027Z (ok).
+[2026-09-18T12:04:30.585+05:30] [INFO] [heartbeat] Backend alive. Uptime: 15m. Last indent sync: 2026-09-18T06:34:00.031Z (ok).
+[2026-09-18T12:08:00.257+05:30] [INFO] [indentSync] Found 2 approved indent item(s) to sync.
+[2026-09-18T12:08:00.814+05:30] [INFO] [indentSync] Sent 2 item(s) for entity AL: QL26Y-00579/S01010175 (approved 2026-09-18T06:37:52.000Z), QL26Y-00579/S01191025 (approved 2026-09-18T06:37:52.000Z)
+[2026-09-18T12:09:30.598+05:30] [INFO] [heartbeat] Backend alive. Uptime: 20m. Last indent sync: 2026-09-18T06:39:00.026Z (ok).
+[2026-09-18T12:14:30.608+05:30] [INFO] [heartbeat] Backend alive. Uptime: 25m. Last indent sync: 2026-09-18T06:44:00.016Z (ok).
+[2026-09-18T12:19:30.599+05:30] [INFO] [heartbeat] Backend alive. Uptime: 30m. Last indent sync: 2026-09-18T06:49:00.017Z (ok).
+[2026-09-18T12:24:30.616+05:30] [INFO] [heartbeat] Backend alive. Uptime: 35m. Last indent sync: 2026-09-18T06:54:00.027Z (ok).
+[2026-09-18T12:29:30.617+05:30] [INFO] [heartbeat] Backend alive. Uptime: 40m. Last indent sync: 2026-09-18T06:59:00.023Z (ok).
+[2026-09-18T12:34:30.619+05:30] [INFO] [heartbeat] Backend alive. Uptime: 45m. Last indent sync: 2026-09-18T07:04:00.024Z (ok).
+[2026-09-18T12:39:30.626+05:30] [INFO] [heartbeat] Backend alive. Uptime: 50m. Last indent sync: 2026-09-18T07:09:00.032Z (ok).
+[2026-09-18T12:44:30.625+05:30] [INFO] [heartbeat] Backend alive. Uptime: 55m. Last indent sync: 2026-09-18T07:14:00.030Z (ok).
+[2026-09-18T12:49:01.660+05:30] [WARN] [DB] Tearing down pool "http" (SIGINT).

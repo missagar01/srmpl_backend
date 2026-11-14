@@ -1,0 +1,34 @@
+[2026-10-20T10:07:13.392+05:30] [INFO] ◇ injected env (0) from .env [2m// tip: ⌘ override existing { override: true }[0m
+[2026-10-20T10:07:14.694+05:30] [INFO] Oracle Client initialized for 11g compatibility
+[2026-10-20T10:07:17.453+05:30] [INFO] Server running at http://localhost:5000
+[2026-10-20T10:07:17.508+05:30] [INFO] [indentSync] Scheduled to run every minute.
+[2026-10-20T10:08:00.033+05:30] [INFO] [SSH Tunnel] Establishing tunnel...
+[2026-10-20T10:08:00.252+05:30] [INFO] [SSH Tunnel] SSH connection successfully established
+[2026-10-20T10:08:00.254+05:30] [INFO] [SSH Tunnel] Local server forwarding 127.0.0.1:1521 -> 127.0.0.1:1521 via SSH
+[2026-10-20T10:08:00.311+05:30] [INFO] [DB] Pool "job" ready (min 0, max 1).
+[2026-10-20T10:12:17.464+05:30] [INFO] [heartbeat] Backend alive. Uptime: 5m. Last indent sync: 2026-10-20T04:42:00.032Z (ok).
+[2026-10-20T10:13:49.189+05:30] [INFO] [DB] Pool "http" ready (min 2, max 10).
+[2026-10-20T10:13:49.235+05:30] [INFO] [orderService] User code not found in USER_MAST for purchaser: AJAY
+[2026-10-20T10:13:49.238+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00720, item: S01112576
+[2026-10-20T10:13:49.292+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-10-20T10:13:49.415+05:30] [INFO] Generated new VRNO: MJ26Y-01260 for entity AL
+[2026-10-20T10:13:49.452+05:30] [INFO] Looking up ADDRESS_MAST details for GST: 22BFNPP2636G1ZG
+[2026-10-20T10:13:49.475+05:30] [INFO] Found Acc Code: EPA02 for GST: 22BFNPP2636G1ZG
+[2026-10-20T10:13:49.476+05:30] [INFO] Looking up contact details for ACC_CODE: EPA02
+[2026-10-20T10:13:49.526+05:30] [INFO] Resolved contact details for ACC_CODE EPA02: {"CONTACT_PERSON":null,"MOBILE":"99263 00190","EMAIL":"patelswitchgear8@gmail.com"}
+[2026-10-20T10:13:49.548+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00720, item: S01112576
+[2026-10-20T10:13:49.561+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-10-20T10:13:49.561+05:30] [INFO] [createOrder] Found indent for QL26Y-00720/S01112576: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"ELT","COST_CODE":"CC001","SLNO":4,"UM":"NOS","MAKE_CODE":"FTC","USER_CODE":"AL008","REMARK":"fuse link bolt type FURNACE"}
+[2026-10-20T10:13:49.562+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00720
+[2026-10-20T10:13:49.563+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[0]: ENTITY=AL, DIV_CODE=F2, DEPT=ELT, COST=CC001, ITEM=S01112576, GST_CODE=07061000
+[2026-10-20T10:13:49.576+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00720, item: S01111420
+[2026-10-20T10:13:49.594+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-10-20T10:13:49.595+05:30] [INFO] [createOrder] Found indent for QL26Y-00720/S01111420: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"ELT","COST_CODE":"CC001","SLNO":3,"UM":"NOS","MAKE_CODE":"FTC","USER_CODE":"AL008","REMARK":"FURNACE"}
+[2026-10-20T10:13:49.597+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[1]: ENTITY=AL, DIV_CODE=F2, DEPT=ELT, COST=CC001, ITEM=S01111420, GST_CODE=undefined
+[2026-10-20T10:13:49.595+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00720
+[2026-10-20T10:13:49.624+05:30] [INFO] [getIndentDetails] Searching => vrno: QL26Y-00720, item: S01111422
+[2026-10-20T10:13:49.641+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-10-20T10:13:49.641+05:30] [INFO] [createOrder] Found indent for QL26Y-00720/S01111422: {"ENTITY_CODE":"AL","DIV_CODE":"F2","DEPT_CODE":"ELT","COST_CODE":"CC001","SLNO":5,"UM":"NOS","MAKE_CODE":"FTC","USER_CODE":"AL008","REMARK":"FURNACE"}
+[2026-10-20T10:13:49.642+05:30] [INFO] [createOrder] DIV_CODE set from DB: F2 for QL26Y-00720
+[2026-10-20T10:13:49.643+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[2]: ENTITY=AL, DIV_CODE=F2, DEPT=ELT, COST=CC001, ITEM=S01111422, GST_CODE=8536
+[2026-10-20T10:14:06.154+05:30] [WARN] [DB] Tearing down pool "http" (SIGINT).

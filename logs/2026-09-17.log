@@ -1,0 +1,74 @@
+[2026-09-17T10:33:50.054+05:30] [INFO] ◇ injected env (0) from .env [2m// tip: ◈ secrets for agents [www.dotenvx.com][0m
+[2026-09-17T10:33:53.858+05:30] [INFO] Server running at http://localhost:5000
+[2026-09-17T10:33:51.320+05:30] [INFO] Oracle Client initialized for 11g compatibility
+[2026-09-17T10:33:53.878+05:30] [INFO] [indentSync] Scheduled to run every minute.
+[2026-09-17T10:34:00.024+05:30] [INFO] [SSH Tunnel] Establishing tunnel...
+[2026-09-17T10:34:00.227+05:30] [INFO] [SSH Tunnel] SSH connection successfully established
+[2026-09-17T10:34:00.231+05:30] [INFO] [SSH Tunnel] Local server forwarding 127.0.0.1:1521 -> 127.0.0.1:1521 via SSH
+[2026-09-17T10:34:00.300+05:30] [INFO] [DB] Pool "job" ready (min 0, max 1).
+[2026-09-17T10:34:19.567+05:30] [ERROR] Error: Expected double-quoted property name in JSON at position 166
+[2026-09-17T10:35:03.188+05:30] [INFO] [DB] Pool "http" ready (min 2, max 10).
+[2026-09-17T10:35:03.243+05:30] [INFO] [orderService] Resolved user code: SR00189 for purchaser: HARPREET SINGH
+[2026-09-17T10:35:03.244+05:30] [INFO] [getIndentDetails] Searching => vrno: QD26Y-00034, item: S01210141
+[2026-09-17T10:35:03.293+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-17T10:35:03.336+05:30] [INFO] Generated new VRNO: MC26Y-00537 for entity PA
+[2026-09-17T10:35:03.368+05:30] [INFO] Looking up ADDRESS_MAST details for GST: 22AEVPK3401N1ZC
+[2026-09-17T10:35:03.401+05:30] [INFO] Found Acc Code: EJA20 for GST: 22AEVPK3401N1ZC
+[2026-09-17T10:35:03.403+05:30] [INFO] Looking up contact details for ACC_CODE: EJA20
+[2026-09-17T10:35:03.434+05:30] [INFO] Resolved contact details for ACC_CODE EJA20: {"CONTACT_PERSON":"JAISHREE ENTERPRISES","MOBILE":"9826592266","EMAIL":null}
+[2026-09-17T10:35:03.459+05:30] [INFO] [getIndentDetails] Searching => vrno: QD26Y-00034, item: S01210141
+[2026-09-17T10:35:03.473+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-17T10:35:03.473+05:30] [INFO] [createOrder] Found indent for QD26Y-00034/S01210141: {"ENTITY_CODE":"PA","DIV_CODE":"C1","DEPT_CODE":"ADMN","COST_CODE":"PANKJ","SLNO":10,"UM":"NOS","MAKE_CODE":"NA","USER_CODE":"PA006","REMARK":"admin"}
+[2026-09-17T10:35:03.473+05:30] [INFO] [createOrder] DIV_CODE set from DB: C1 for QD26Y-00034
+[2026-09-17T10:35:03.474+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[0]: ENTITY=PA, DIV_CODE=C1, DEPT=ADMN, COST=PANKJ, ITEM=S01210141, GST_CODE=4412
+[2026-09-17T10:35:03.488+05:30] [INFO] [getIndentDetails] Searching => vrno: QD26Y-00034, item: S01111560
+[2026-09-17T10:35:03.504+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-17T10:35:03.504+05:30] [INFO] [createOrder] DIV_CODE set from DB: C1 for QD26Y-00034
+[2026-09-17T10:35:03.505+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[1]: ENTITY=PA, DIV_CODE=C1, DEPT=ADMN, COST=PANKJ, ITEM=S01111560, GST_CODE=undefined
+[2026-09-17T10:35:03.504+05:30] [INFO] [createOrder] Found indent for QD26Y-00034/S01111560: {"ENTITY_CODE":"PA","DIV_CODE":"C1","DEPT_CODE":"ADMN","COST_CODE":"PANKJ","SLNO":6,"UM":"NOS","MAKE_CODE":"NA","USER_CODE":"PA006","REMARK":"admin"}
+[2026-09-17T10:35:03.519+05:30] [INFO] [getIndentDetails] Searching => vrno: QD26Y-00034, item: S01111559
+[2026-09-17T10:35:03.535+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-17T10:35:03.535+05:30] [INFO] [createOrder] Found indent for QD26Y-00034/S01111559: {"ENTITY_CODE":"PA","DIV_CODE":"C1","DEPT_CODE":"ADMN","COST_CODE":"PANKJ","SLNO":5,"UM":"NOS","MAKE_CODE":"NA","USER_CODE":"PA006","REMARK":"admin"}
+[2026-09-17T10:35:03.536+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[2]: ENTITY=PA, DIV_CODE=C1, DEPT=ADMN, COST=PANKJ, ITEM=S01111559, GST_CODE=undefined
+[2026-09-17T10:35:03.536+05:30] [INFO] [createOrder] DIV_CODE set from DB: C1 for QD26Y-00034
+[2026-09-17T10:35:03.550+05:30] [INFO] [getIndentDetails] Searching => vrno: QD26Y-00034, item: S01310175
+[2026-09-17T10:35:03.566+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-17T10:35:03.566+05:30] [INFO] [createOrder] Found indent for QD26Y-00034/S01310175: {"ENTITY_CODE":"PA","DIV_CODE":"C1","DEPT_CODE":"ADMN","COST_CODE":"PANKJ","SLNO":11,"UM":"PCS","MAKE_CODE":"NA","USER_CODE":"PA006","REMARK":"admin"}
+[2026-09-17T10:35:03.566+05:30] [INFO] [createOrder] DIV_CODE set from DB: C1 for QD26Y-00034
+[2026-09-17T10:35:03.567+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[3]: ENTITY=PA, DIV_CODE=C1, DEPT=ADMN, COST=PANKJ, ITEM=S01310175, GST_CODE=01069020
+[2026-09-17T10:35:03.581+05:30] [INFO] [getIndentDetails] Searching => vrno: QD26Y-00034, item: S01310014
+[2026-09-17T10:35:03.597+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-17T10:35:03.597+05:30] [INFO] [createOrder] Found indent for QD26Y-00034/S01310014: {"ENTITY_CODE":"PA","DIV_CODE":"C1","DEPT_CODE":"ADMN","COST_CODE":"PANKJ","SLNO":9,"UM":"NOS","MAKE_CODE":"NA","USER_CODE":"PA006","REMARK":"admin"}
+[2026-09-17T10:35:03.598+05:30] [INFO] [createOrder] DIV_CODE set from DB: C1 for QD26Y-00034
+[2026-09-17T10:35:03.598+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[4]: ENTITY=PA, DIV_CODE=C1, DEPT=ADMN, COST=PANKJ, ITEM=S01310014, GST_CODE=3824
+[2026-09-17T10:35:03.613+05:30] [INFO] [getIndentDetails] Searching => vrno: QD26Y-00034, item: S01310055
+[2026-09-17T10:35:03.629+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-17T10:35:03.629+05:30] [INFO] [createOrder] Found indent for QD26Y-00034/S01310055: {"ENTITY_CODE":"PA","DIV_CODE":"C1","DEPT_CODE":"ADMN","COST_CODE":"PANKJ","SLNO":8,"UM":"NOS","MAKE_CODE":"NA","USER_CODE":"PA006","REMARK":"admin"}
+[2026-09-17T10:35:03.629+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[5]: ENTITY=PA, DIV_CODE=C1, DEPT=ADMN, COST=PANKJ, ITEM=S01310055, GST_CODE=4820
+[2026-09-17T10:35:03.629+05:30] [INFO] [createOrder] DIV_CODE set from DB: C1 for QD26Y-00034
+[2026-09-17T10:35:03.644+05:30] [INFO] [getIndentDetails] Searching => vrno: QD26Y-00034, item: S01310054
+[2026-09-17T10:35:03.660+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-17T10:35:03.660+05:30] [INFO] [createOrder] Found indent for QD26Y-00034/S01310054: {"ENTITY_CODE":"PA","DIV_CODE":"C1","DEPT_CODE":"ADMN","COST_CODE":"PANKJ","SLNO":7,"UM":"NOS","MAKE_CODE":"NA","USER_CODE":"PA006","REMARK":"admin"}
+[2026-09-17T10:35:03.660+05:30] [INFO] [createOrder] DIV_CODE set from DB: C1 for QD26Y-00034
+[2026-09-17T10:35:03.661+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[6]: ENTITY=PA, DIV_CODE=C1, DEPT=ADMN, COST=PANKJ, ITEM=S01310054, GST_CODE=4820
+[2026-09-17T10:35:03.675+05:30] [INFO] [getIndentDetails] Searching => vrno: QD26Y-00034, item: S01310008
+[2026-09-17T10:35:03.691+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-17T10:35:03.691+05:30] [INFO] [createOrder] Found indent for QD26Y-00034/S01310008: {"ENTITY_CODE":"PA","DIV_CODE":"C1","DEPT_CODE":"ADMN","COST_CODE":"PANKJ","SLNO":4,"UM":"BOX","MAKE_CODE":"NA","USER_CODE":"PA006","REMARK":"admin"}
+[2026-09-17T10:35:03.692+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[7]: ENTITY=PA, DIV_CODE=C1, DEPT=ADMN, COST=PANKJ, ITEM=S01310008, GST_CODE=9608
+[2026-09-17T10:35:03.692+05:30] [INFO] [createOrder] DIV_CODE set from DB: C1 for QD26Y-00034
+[2026-09-17T10:35:03.707+05:30] [INFO] [getIndentDetails] Searching => vrno: QD26Y-00034, item: S01150856
+[2026-09-17T10:35:03.724+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-17T10:35:03.725+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[8]: ENTITY=PA, DIV_CODE=C1, DEPT=ADMN, COST=PANKJ, ITEM=S01150856, GST_CODE=8483
+[2026-09-17T10:35:03.724+05:30] [INFO] [createOrder] Found indent for QD26Y-00034/S01150856: {"ENTITY_CODE":"PA","DIV_CODE":"C1","DEPT_CODE":"ADMN","COST_CODE":"PANKJ","SLNO":3,"UM":"NOS","MAKE_CODE":"NA","USER_CODE":"PA006","REMARK":"admin"}
+[2026-09-17T10:35:03.725+05:30] [INFO] [createOrder] DIV_CODE set from DB: C1 for QD26Y-00034
+[2026-09-17T10:35:03.740+05:30] [INFO] [getIndentDetails] Searching => vrno: QD26Y-00034, item: S01150592
+[2026-09-17T10:35:03.757+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-17T10:35:03.757+05:30] [INFO] [createOrder] Found indent for QD26Y-00034/S01150592: {"ENTITY_CODE":"PA","DIV_CODE":"C1","DEPT_CODE":"ADMN","COST_CODE":"PANKJ","SLNO":2,"UM":"NOS","MAKE_CODE":"NA","USER_CODE":"PA006","REMARK":"admin"}
+[2026-09-17T10:35:03.757+05:30] [INFO] [createOrder] DIV_CODE set from DB: C1 for QD26Y-00034
+[2026-09-17T10:35:03.757+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[9]: ENTITY=PA, DIV_CODE=C1, DEPT=ADMN, COST=PANKJ, ITEM=S01150592, GST_CODE=9608
+[2026-09-17T10:35:03.786+05:30] [INFO] [getIndentDetails] Searching => vrno: QD26Y-00034, item: S01150729
+[2026-09-17T10:35:03.805+05:30] [INFO] [getIndentDetails] ✓ Found in view_indent_engine
+[2026-09-17T10:35:03.807+05:30] [INFO] [createOrder] Found indent for QD26Y-00034/S01150729: {"ENTITY_CODE":"PA","DIV_CODE":"C1","DEPT_CODE":"ADMN","COST_CODE":"PANKJ","SLNO":1,"UM":"PCS","MAKE_CODE":"NA","USER_CODE":"PA006","REMARK":"admin"}
+[2026-09-17T10:35:03.807+05:30] [INFO] [createOrder] DIV_CODE set from DB: C1 for QD26Y-00034
+[2026-09-17T10:35:03.810+05:30] [INFO] [createOrder] ====> INSERT ORDER_BODY item[10]: ENTITY=PA, DIV_CODE=C1, DEPT=ADMN, COST=PANKJ, ITEM=S01150729, GST_CODE=9608
+[2026-09-17T10:35:21.341+05:30] [WARN] [DB] Tearing down pool "http" (SIGINT).
