@@ -23,15 +23,15 @@ const insertOrder = async (req, res, next) => {
     }
 
     if (!header || !items || !Array.isArray(items) || items.length === 0) {
-      return res.status(400).json({ error: 'Required fields missing (header, items[] or body[]).' });
+      const err = new Error('Required fields missing (header, items[] or body[]).');
+      err.statusCode = 400;
+      err.type = 'VALIDATION_ERROR';
+      return next(err);
     }
 
     await orderService.createOrder({ header, items });
     res.status(200).json({ status: true, message: 'Order created successfully.' });
   } catch (err) {
-    if (err.type === 'ACCOUNT_NOT_FOUND' || err.type === 'VALIDATION_ERROR') {
-      return res.status(err.statusCode).json({ error: err.type, details: err.message });
-    }
     next(err);
   }
 };

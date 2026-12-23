@@ -42,6 +42,14 @@ app.use(express.static(path.join(__dirname, "public")));
 app.use("/api", orderRoutes);
 app.use("/api/chatbot", chatbotRoutes);
 
+// Unmatched routes (404)
+app.use((req, res, next) => {
+  const err = new Error(`Route not found: ${req.method} ${req.originalUrl}`);
+  err.statusCode = 404;
+  err.type = 'NOT_FOUND';
+  next(err);
+});
+
 // Error Handling Middleware (must be last)
 app.use(errorHandler);
 
